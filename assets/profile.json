@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-16T12:24:57Z",
+  "generated_at": "2026-11-23T13:59:34Z",
   "stats": {
     "commits": 385,
     "stars": 20,
-    "public_repos": 15,
+    "public_repos": 13,
     "followers": 14
   },
   "repos": {
@@ -28,11 +28,11 @@
     "NeTenebrae-Sec/neCyberWiki": {
       "full_name": "NeTenebrae-Sec/neCyberWiki",
       "description": "Este repositorio contiene notas organizadas sobre ciberseguridad y ciencias de la computación. Todo basado en lo que voy aprendiendo y aplicando en la práctica.",
-      "language": null,
+      "language": "Astro",
       "stars": 9,
       "homepage": "https://netenebrae-sec.github.io/neCyberWiki/",
       "url": "https://github.com/NeTenebrae-Sec/neCyberWiki",
-      "updated_at": "2026-10-21T21:25:55Z"
+      "updated_at": "2026-11-18T04:54:48Z"
     },
     "NeTenebrae-Sec/nenvim": {
       "full_name": "NeTenebrae-Sec/nenvim",
