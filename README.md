@@ -3,12 +3,12 @@
   Edit profile.config.json and regenerate:
       cargo run --release              # refresh GitHub data + rebuild
       cargo run --release -- generate  # rebuild from assets/profile.json
-  Last data sync: 2026-11-23T13:59:34Z
+  Last data sync: 2026-11-27T02:55:30Z
 -->
 
 <p align="center"><img src="assets/stage/hero.svg" width="100%" alt="neteumbra — Fullstack Developer. Java &amp; Astro · Linux &amp; SecOps. Available for new projects." /></p>
 
-<p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="FULLSTACK DEVELOPER   ·   SECURITY BY DEFAULT   ·   JAVA   ·   SPRING BOOT   ·   TYPESCRIPT   ·   ASTRO   ·   LINUX   ·   DOCKER   ·   SECOPS   ·   385 COMMITS · 12M   ·   20 STARS   ·   13 PUBLIC REPOS   ·   14 FOLLOWERS   ·   SYNC 2026-11-23   ·   THANKS FOR STOPPING BY   ★   " /></p>
+<p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="FULLSTACK DEVELOPER   ·   SECURITY BY DEFAULT   ·   JAVA   ·   SPRING BOOT   ·   TYPESCRIPT   ·   ASTRO   ·   LINUX   ·   DOCKER   ·   SECOPS   ·   385 COMMITS · 12M   ·   20 STARS   ·   13 PUBLIC REPOS   ·   14 FOLLOWERS   ·   SYNC 2026-11-27   ·   THANKS FOR STOPPING BY   ★   " /></p>
 
 <p align="center"><img src="assets/stage/about.svg" width="100%" alt="01 / About neteumbra — fullstack developer. Web, APIs, Linux and security; also a Spanish-language hacking and Linux channel." /></p>
 

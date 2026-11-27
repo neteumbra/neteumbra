@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T13:59:34Z",
+  "generated_at": "2026-11-27T02:55:30Z",
   "stats": {
     "commits": 385,
     "stars": 20,
@@ -9,7 +9,7 @@
   "repos": {
     "NeTenebrae-Sec/neBSPWM": {
       "full_name": "NeTenebrae-Sec/neBSPWM",
-      "description": "My bspwm desktop environment | IN DEVELOPMENT",
+      "description": "Mi entorno de trabajo en bspwm | EN DESARROLLO",
       "language": "QML",
       "stars": 10,
       "homepage": null,
@@ -18,7 +18,7 @@
     },
     "NeTenebrae-Sec/neCyberWiki": {
       "full_name": "NeTenebrae-Sec/neCyberWiki",
-      "description": "Organized notes on cybersecurity and computer science, based on what I keep learning and applying in practice.",
+      "description": "Este repositorio contiene notas organizadas sobre ciberseguridad y ciencias de la computación. Todo basado en lo que voy aprendiendo y aplicando en la práctica.",
       "language": "Astro",
       "stars": 9,
       "homepage": "https://netenebrae-sec.github.io/neCyberWiki/",
