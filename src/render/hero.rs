@@ -104,7 +104,7 @@ mod tests {
         let svg = render(&config(), &Cache::default());
         assert!(svg.contains("viewBox=\"0 0 900 300\""));
         assert!(svg.contains("aria-label="));
-        assert!(svg.contains("NETEUMBRA"));
+        assert!(svg.contains(">NETEUMBRA</text>"));
         assert!(!svg.contains("<script"));
     }
 
