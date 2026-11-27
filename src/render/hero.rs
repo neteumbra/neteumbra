@@ -49,11 +49,20 @@ pub fn render(cfg: &Config, _cache: &Cache) -> String {
         esc(&cfg.tagline)
     ));
 
-    // Status + handle.
+    // Status + portfolio.
+    let portfolio = portfolio_label(cfg);
+    let portfolio_text = if portfolio.is_empty() {
+        String::new()
+    } else {
+        format!(
+            r#"<text x="852" y="262" font-size="9.5" fill="{MUTED_2}" letter-spacing="1.6" text-anchor="end">{}</text>"#,
+            esc(&portfolio)
+        )
+    };
     body.push_str(&format!(
-        r#"<circle class="pulse" cx="52" cy="258" r="4" fill="{ACCENT}"/><text x="66" y="262" font-size="10.5" fill="{ACCENT}" letter-spacing="1.8">{}</text><text x="852" y="262" font-size="9.5" fill="{MUTED_2}" letter-spacing="1.6" text-anchor="end">GITHUB.COM/{}</text>"#,
+        r#"<circle class="pulse" cx="52" cy="258" r="4" fill="{ACCENT}"/><text x="66" y="262" font-size="10.5" fill="{ACCENT}" letter-spacing="1.8">{}</text>{}"#,
         esc(&status),
-        esc(&cfg.handle.to_uppercase())
+        portfolio_text
     ));
 
     let alt = alt(cfg);
@@ -69,6 +78,22 @@ pub fn alt(cfg: &Config) -> String {
         cfg.tagline,
         sentence_case(&cfg.status)
     )
+}
+
+/// The hero's bottom rail points at the portfolio URL from the config, not at
+/// the GitHub handle: the profile lives on GitHub Pages.
+fn portfolio_label(cfg: &Config) -> String {
+    cfg.contacts
+        .iter()
+        .find(|c| c.label.eq_ignore_ascii_case("portfolio"))
+        .map(|c| {
+            c.url
+                .trim_start_matches("https://")
+                .trim_start_matches("http://")
+                .trim_end_matches('/')
+                .to_uppercase()
+        })
+        .unwrap_or_default()
 }
 
 fn defs() -> String {
@@ -122,7 +147,8 @@ mod tests {
             assert!(!svg.contains(needle), "{needle} should not be in the hero");
         }
         assert!(svg.contains("FULLSTACK DEVELOPER"));
-        assert!(svg.contains("GITHUB.COM/NETEUMBRA"));
+        assert!(svg.contains("NETEUMBRA.GITHUB.IO"));
+        assert!(!svg.contains("GITHUB.COM/"));
         assert!(svg.contains("AVAILABLE FOR NEW PROJECTS"));
         assert!(svg.contains("prefers-reduced-motion"));
     }

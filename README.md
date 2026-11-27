@@ -21,7 +21,6 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/neteumbra"><img src="assets/stage/contact-github.svg" height="44" alt="GITHUB ↗" /></a>
 
 <a href="https://www.youtube.com/@neteumbra"><img src="assets/stage/contact-youtube.svg" height="44" alt="YOUTUBE ↗" /></a>
 <a href="https://neteumbra.github.io"><img src="assets/stage/contact-portfolio.svg" height="44" alt="PORTFOLIO ↗" /></a>

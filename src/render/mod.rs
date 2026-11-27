@@ -243,7 +243,6 @@ mod tests {
             "assets/stage/about.svg",
             "assets/stage/h-targets.svg",
             "assets/stage/target-0.svg",
-            "assets/stage/contact-github.svg",
             "assets/stage/ticker.svg",
         ] {
             assert!(paths.contains(&expected), "missing {expected}");
