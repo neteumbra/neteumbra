@@ -5,19 +5,21 @@
 //! self-contained. Animations are pure CSS and are disabled when the reader asks
 //! for reduced motion.
 
-pub const BG: &str = "#05090a";
-pub const BG_DEEP: &str = "#020405";
-pub const SURFACE: &str = "#0a1113";
-pub const SURFACE_2: &str = "#0e1719";
-pub const SURFACE_3: &str = "#132124";
-pub const INK: &str = "#f2f6f1";
-pub const INK_DARK: &str = "#06100a";
-pub const MUTED: &str = "#a8b6ae";
-pub const MUTED_2: &str = "#7e8f86";
-pub const ACCENT: &str = "#7df29a";
-pub const ACCENT_STRONG: &str = "#a8ffbc";
-pub const LINE: &str = "rgba(242,246,241,0.10)";
-pub const LINE_STRONG: &str = "rgba(242,246,241,0.20)";
+// Palette sampled from the reference art: plum/navy shadows, slate haze,
+// warm cream highlights and a muted sage accent.
+pub const BG: &str = "#1e1d29";
+pub const BG_DEEP: &str = "#15141d";
+pub const SURFACE: &str = "#272633";
+pub const SURFACE_2: &str = "#2e2e3f";
+pub const SURFACE_3: &str = "#353947";
+pub const INK: &str = "#ecd7b8";
+pub const INK_DARK: &str = "#1e1e2c";
+pub const MUTED: &str = "#b0a398";
+pub const MUTED_2: &str = "#857e87";
+pub const ACCENT: &str = "#a9b39c";
+pub const ACCENT_STRONG: &str = "#c3c6b9";
+pub const LINE: &str = "rgba(236,215,184,0.10)";
+pub const LINE_STRONG: &str = "rgba(236,215,184,0.20)";
 
 pub const MONO: &str = "'JetBrains Mono','Fira Code','SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace";
 /// Advance width of the system monospace stack, as a fraction of the font size.
