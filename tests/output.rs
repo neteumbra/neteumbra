@@ -33,20 +33,6 @@ fn cache() -> Cache {
             10,
             None,
         ),
-        (
-            "HertexCode/golaya",
-            "backend para proyecto principal generation",
-            "JavaScript",
-            0,
-            None,
-        ),
-        (
-            "NeTenebrae-Sec/nenvim",
-            "My personal nvim config.",
-            "Lua",
-            0,
-            None,
-        ),
     ] {
         cache.repos.insert(
             repo.into(),
@@ -101,7 +87,7 @@ fn every_svg_is_well_formed_xml_and_self_contained() {
         );
         checked += 1;
     }
-    assert!(checked >= 12, "only {checked} SVGs checked");
+    assert!(checked >= 10, "only {checked} SVGs checked");
 }
 
 #[test]
@@ -126,7 +112,7 @@ fn readme_references_only_generated_files() {
         );
         found += 1;
     }
-    assert!(found >= 12, "only {found} README images found");
+    assert!(found >= 10, "only {found} README images found");
 }
 
 #[test]
@@ -170,7 +156,7 @@ fn readme_is_images_only_and_alt_text_is_clean() {
 fn missing_repo_metadata_does_not_break_the_layout() {
     let output = build(&config(), &Cache::default());
     let rows = output.images.targets.len();
-    assert_eq!(rows, 4);
+    assert_eq!(rows, 2);
     for file in output.files.iter().filter(|f| f.path.contains("target-")) {
         let mut reader = quick_xml::Reader::from_str(&file.content);
         while let Ok(event) = reader.read_event() {

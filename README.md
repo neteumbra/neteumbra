@@ -16,8 +16,6 @@
 <img src="assets/stage/h-targets.svg" width="100%" alt="Select target: featured projects" /><br>
 <a href="https://github.com/NeTenebrae-Sec/neCyberWiki"><img src="assets/stage/target-0.svg" width="100%" alt="01 — neCyberWiki: Personal cybersecurity knowledge base: pentesting notes, CTF write-ups and cheatsheets, published as a browsable static site. (9 stars)" /></a><br>
 <a href="https://github.com/NeTenebrae-Sec/neBSPWM"><img src="assets/stage/target-1.svg" width="100%" alt="02 — neBSPWM: My bspwm desktop environment: a tuned Linux workstation with a custom QML status bar and helper scripts. (10 stars) — in development" /></a><br>
-<a href="https://github.com/HertexCode/golaya"><img src="assets/stage/target-2.svg" width="100%" alt="03 — golaya: Fullstack court-booking platform: real-time availability, admin panel and per-user booking history. (0 stars)" /></a><br>
-<a href="https://github.com/NeTenebrae-Sec/nenvim"><img src="assets/stage/target-3.svg" width="100%" alt="04 — nenvim: My Neovim configuration: LSP, treesitter and the plugins I actually use, kept small on purpose. (0 stars)" /></a><br>
 </p>
 
 <p align="center">

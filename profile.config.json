@@ -31,17 +31,6 @@
 			"repo": "NeTenebrae-Sec/neBSPWM",
 			"description": "My bspwm desktop environment: a tuned Linux workstation with a custom QML status bar and helper scripts.",
 			"tag": "QML · LINUX"
-		},
-		{
-			"repo": "HertexCode/golaya",
-			"description": "Fullstack court-booking platform: real-time availability, admin panel and per-user booking history.",
-			"tag": "FULLSTACK",
-			"live": "https://golaya.vercel.app/"
-		},
-		{
-			"repo": "NeTenebrae-Sec/nenvim",
-			"description": "My Neovim configuration: LSP, treesitter and the plugins I actually use, kept small on purpose.",
-			"tag": "LUA"
 		}
 	],
 

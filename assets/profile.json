@@ -7,15 +7,6 @@
     "followers": 14
   },
   "repos": {
-    "HertexCode/golaya": {
-      "full_name": "HertexCode/golaya",
-      "description": "backend para proyecto principal generation",
-      "language": "JavaScript",
-      "stars": 0,
-      "homepage": null,
-      "url": "https://github.com/HertexCode/golaya",
-      "updated_at": "2026-11-05T09:35:14Z"
-    },
     "NeTenebrae-Sec/neBSPWM": {
       "full_name": "NeTenebrae-Sec/neBSPWM",
       "description": "Mi entorno de trabajo en bspwm | EN DESARROLLO",
@@ -33,15 +24,6 @@
       "homepage": "https://netenebrae-sec.github.io/neCyberWiki/",
       "url": "https://github.com/NeTenebrae-Sec/neCyberWiki",
       "updated_at": "2026-11-18T04:54:48Z"
-    },
-    "NeTenebrae-Sec/nenvim": {
-      "full_name": "NeTenebrae-Sec/nenvim",
-      "description": "My personal nvim config.",
-      "language": "Lua",
-      "stars": 0,
-      "homepage": null,
-      "url": "https://github.com/NeTenebrae-Sec/nenvim",
-      "updated_at": "2026-10-21T20:12:48Z"
     }
   }
 }

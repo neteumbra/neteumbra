@@ -247,7 +247,7 @@ mod tests {
         ] {
             assert!(paths.contains(&expected), "missing {expected}");
         }
-        assert_eq!(out.images.targets.len(), 4);
+        assert_eq!(out.images.targets.len(), 2);
     }
 
     #[test]
