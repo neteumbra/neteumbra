@@ -35,8 +35,12 @@
 	],
 
 	"contacts": [
+		{
+			"label": "PORTFOLIO",
+			"url": "https://neteumbra.github.io",
+			"filled": true
+		},
 		{ "label": "YOUTUBE", "url": "https://www.youtube.com/@neteumbra" },
-		{ "label": "PORTFOLIO", "url": "https://neteumbra.github.io" },
 		{ "label": "CONTACT", "url": "https://neteumbra.github.io/contacto" }
 	]
 }

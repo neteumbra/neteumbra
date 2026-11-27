@@ -11,4 +11,4 @@ text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Menlo,Consolas,'D
 .mq{animation:mq var(--mq-dur) linear infinite}
 @keyframes mq{to{transform:translateX(var(--mq-shift))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style><defs></defs><rect x=".5" y=".5" width="149" height="43" rx="8" fill="#0a1113" stroke="rgba(242,246,241,0.20)"/><text x="75" y="27" font-size="10.5" fill="#a8b6ae" letter-spacing="1.8" text-anchor="middle">PORTFOLIO ↗</text></svg>
+</style><defs></defs><rect x=".5" y=".5" width="149" height="43" rx="8" fill="#7df29a" stroke="#7df29a"/><text x="75" y="27" font-size="10.5" fill="#06100a" letter-spacing="1.8" text-anchor="middle">PORTFOLIO ↗</text></svg>
