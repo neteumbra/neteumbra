@@ -32,8 +32,6 @@ pub struct Config {
     #[serde(default)]
     pub projects: Vec<ProjectCfg>,
     #[serde(default)]
-    pub signals: Vec<SignalCfg>,
-    #[serde(default)]
     pub contacts: Vec<ContactCfg>,
 }
 
@@ -55,17 +53,6 @@ pub struct ProjectCfg {
     pub url: Option<String>,
     #[serde(default)]
     pub wip: bool,
-}
-
-#[derive(Debug, Clone, Deserialize)]
-pub struct SignalCfg {
-    pub label: String,
-    pub title: String,
-    pub value: String,
-    #[serde(default)]
-    pub description: String,
-    #[serde(default)]
-    pub url: Option<String>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -207,30 +194,6 @@ fn description_is_wip(description: &str) -> bool {
     ["en desarrollo", "in development", "work in progress", "wip"]
         .iter()
         .any(|needle| d.contains(needle))
-}
-
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct ResolvedSignal {
-    pub label: String,
-    pub title: String,
-    pub value: String,
-    pub description: String,
-    pub url: Option<String>,
-}
-
-impl Config {
-    pub fn signals(&self) -> Vec<ResolvedSignal> {
-        self.signals
-            .iter()
-            .map(|s| ResolvedSignal {
-                label: s.label.clone(),
-                title: s.title.clone(),
-                value: s.value.clone(),
-                description: s.description.clone(),
-                url: s.url.clone().filter(|u| !u.trim().is_empty()),
-            })
-            .collect()
-    }
 }
 
 /// Stable filename fragment: "NeTenebrae-Sec/neCyberWiki" → "necyberwiki".

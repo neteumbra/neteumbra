@@ -21,11 +21,6 @@
 </p>
 
 <p align="center">
-<img src="assets/stage/h-signal.svg" width="100%" alt="Signal: elsewhere on the internet" /><br>
-<a href="https://www.youtube.com/@neteumbra"><img src="assets/stage/signal-0.svg" width="100%" alt="CONTENT — 17.5K subscribers · 18 videos · Linux tutorials, OverTheWire challenges and cybersecurity outreach in Spanish." /></a><br>
-</p>
-
-<p align="center">
 <img src="assets/stage/h-contact.svg" width="100%" alt="Contact" /><br>
 <a href="https://github.com/neteumbra"><img src="assets/stage/contact-github.svg" height="44" alt="GITHUB ↗" /></a>
 

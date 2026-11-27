@@ -45,16 +45,6 @@
 		}
 	],
 
-	"signals": [
-		{
-			"label": "CONTENT",
-			"title": "neteumbra on YouTube",
-			"value": "17.5K subscribers · 18 videos",
-			"description": "Linux tutorials, OverTheWire challenges and cybersecurity outreach in Spanish.",
-			"url": "https://www.youtube.com/@neteumbra"
-		}
-	],
-
 	"contacts": [
 		{
 			"label": "GITHUB",

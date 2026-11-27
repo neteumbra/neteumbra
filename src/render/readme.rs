@@ -36,18 +36,6 @@ pub fn render(input: &Inputs<'_>) -> String {
     }
     out.push_str("</p>\n");
 
-    // Signals.
-    if let Some(header) = &input.images.signal_header {
-        out.push_str("\n<p align=\"center\">\n");
-        out.push_str(&img(header, None));
-        out.push_str("<br>\n");
-        for image in &input.images.signals {
-            out.push_str(&img(image, image.href.as_deref()));
-            out.push_str("<br>\n");
-        }
-        out.push_str("</p>\n");
-    }
-
     // Contact.
     out.push_str("\n<p align=\"center\">\n");
     out.push_str(&img(&input.images.contact_header, None));

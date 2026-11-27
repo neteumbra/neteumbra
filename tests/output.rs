@@ -101,7 +101,7 @@ fn every_svg_is_well_formed_xml_and_self_contained() {
         );
         checked += 1;
     }
-    assert!(checked >= 15, "only {checked} SVGs checked");
+    assert!(checked >= 14, "only {checked} SVGs checked");
 }
 
 #[test]

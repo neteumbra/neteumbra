@@ -29,8 +29,6 @@ pub struct Images {
     pub about: Image,
     pub target_header: Image,
     pub targets: Vec<Image>,
-    pub signal_header: Option<Image>,
-    pub signals: Vec<Image>,
     pub contact_header: Image,
     pub contacts: Vec<Image>,
     pub ticker: Image,
@@ -40,10 +38,6 @@ impl Images {
     pub fn all(&self) -> Vec<&Image> {
         let mut out = vec![&self.hero, &self.ticker, &self.about, &self.target_header];
         out.extend(self.targets.iter());
-        if let Some(header) = &self.signal_header {
-            out.push(header);
-        }
-        out.extend(self.signals.iter());
         out.push(&self.contact_header);
         out.extend(self.contacts.iter());
         out
@@ -63,7 +57,6 @@ pub struct Output {
 
 pub fn build(cfg: &Config, cache: &Cache) -> Output {
     let projects = cfg.projects(cache);
-    let signals = cfg.signals();
     let mut files: Vec<File> = Vec::new();
 
     let mut images = Images {
@@ -135,46 +128,6 @@ pub fn build(cfg: &Config, cache: &Cache) -> Output {
             &mut files,
             row::render(&row, i, projects.len()),
         ));
-    }
-
-    if !signals.is_empty() {
-        images.signal_header = Some(image(
-            "assets/stage/h-signal.svg",
-            "Signal: elsewhere on the internet",
-            None,
-            None,
-            &mut files,
-            section::render("Signal", &format!("[ {:02} SIGNALS ]", signals.len())),
-        ));
-        for (i, signal) in signals.iter().enumerate() {
-            let description = if signal.description.trim().is_empty() {
-                signal.value.clone()
-            } else {
-                format!("{} · {}", signal.value, signal.description)
-            };
-            let row = Row {
-                index: "▸".into(),
-                title: &signal.title,
-                description: &description,
-                tag: &signal.label,
-                stars: None,
-                action: if signal.url.is_some() {
-                    Action::Open
-                } else {
-                    Action::None
-                },
-                wip: false,
-            };
-            let file = format!("assets/stage/signal-{i}.svg");
-            images.signals.push(image(
-                &file,
-                format!("{} — {}", signal.label, description),
-                signal.url.clone(),
-                None,
-                &mut files,
-                row::render(&row, i, signals.len()),
-            ));
-        }
     }
 
     images.contact_header = image(
@@ -300,8 +253,6 @@ mod tests {
             "assets/stage/about.svg",
             "assets/stage/h-targets.svg",
             "assets/stage/target-0.svg",
-            "assets/stage/h-signal.svg",
-            "assets/stage/signal-0.svg",
             "assets/stage/h-contact.svg",
             "assets/stage/contact-github.svg",
             "assets/stage/ticker.svg",

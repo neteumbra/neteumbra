@@ -78,21 +78,6 @@
 				"additionalProperties": false
 			}
 		},
-		"signals": {
-			"type": "array",
-			"items": {
-				"type": "object",
-				"required": ["label", "title", "value"],
-				"properties": {
-					"label": { "type": "string" },
-					"title": { "type": "string" },
-					"value": { "type": "string" },
-					"description": { "type": "string" },
-					"url": { "type": "string" }
-				},
-				"additionalProperties": false
-			}
-		},
 		"contacts": {
 			"type": "array",
 			"items": {
