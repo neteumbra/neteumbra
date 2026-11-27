@@ -29,7 +29,6 @@ pub struct Images {
     pub about: Image,
     pub target_header: Image,
     pub targets: Vec<Image>,
-    pub contact_header: Image,
     pub contacts: Vec<Image>,
     pub ticker: Image,
 }
@@ -38,7 +37,6 @@ impl Images {
     pub fn all(&self) -> Vec<&Image> {
         let mut out = vec![&self.hero, &self.ticker, &self.about, &self.target_header];
         out.extend(self.targets.iter());
-        out.push(&self.contact_header);
         out.extend(self.contacts.iter());
         out
     }
@@ -130,14 +128,6 @@ pub fn build(cfg: &Config, cache: &Cache) -> Output {
         ));
     }
 
-    images.contact_header = image(
-        "assets/stage/h-contact.svg",
-        "Contact",
-        None,
-        None,
-        &mut files,
-        section::render("Contact", &format!("[ {:02} LINKS ]", cfg.contacts.len())),
-    );
     for contact in &cfg.contacts {
         let file = format!("assets/stage/contact-{}.svg", slug(&contact.label));
         images.contacts.push(image(
@@ -253,7 +243,6 @@ mod tests {
             "assets/stage/about.svg",
             "assets/stage/h-targets.svg",
             "assets/stage/target-0.svg",
-            "assets/stage/h-contact.svg",
             "assets/stage/contact-github.svg",
             "assets/stage/ticker.svg",
         ] {

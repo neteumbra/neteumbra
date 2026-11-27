@@ -38,8 +38,6 @@ pub fn render(input: &Inputs<'_>) -> String {
 
     // Contact.
     out.push_str("\n<p align=\"center\">\n");
-    out.push_str(&img(&input.images.contact_header, None));
-    out.push_str("<br>\n");
     for image in &input.images.contacts {
         out.push_str(&img(image, image.href.as_deref()));
         out.push('\n');
