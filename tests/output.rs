@@ -28,7 +28,7 @@ fn cache() -> Cache {
         ),
         (
             "NeTenebrae-Sec/neBSPWM",
-            "Mi entorno de trabajo en bspwm | EN DESARROLLO",
+            "My bspwm desktop environment | IN DEVELOPMENT",
             "QML",
             10,
             None,
