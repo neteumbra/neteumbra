@@ -87,7 +87,7 @@ fn every_svg_is_well_formed_xml_and_self_contained() {
         );
         checked += 1;
     }
-    assert!(checked >= 10, "only {checked} SVGs checked");
+    assert!(checked >= 9, "only {checked} SVGs checked");
 }
 
 #[test]
@@ -112,7 +112,7 @@ fn readme_references_only_generated_files() {
         );
         found += 1;
     }
-    assert!(found >= 10, "only {found} README images found");
+    assert!(found >= 9, "only {found} README images found");
 }
 
 #[test]
@@ -122,6 +122,11 @@ fn readme_is_images_only_and_alt_text_is_clean() {
 
     let hero_alt = "alt=\"neteumbra — Fullstack Developer.";
     assert!(readme.content.contains(hero_alt));
+    assert!(!readme.content.contains("CONTACT ↗"), "contact button is back");
+    assert!(
+        !readme.content.contains("new projects"),
+        "availability status is back"
+    );
     for banned in [
         "Plain text version",
         "How this README is built",

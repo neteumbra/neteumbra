@@ -21,6 +21,7 @@ pub struct Config {
     pub tagline: String,
     #[serde(default = "default_kicker")]
     pub kicker: String,
+    #[serde(default)]
     pub status: String,
     pub about: String,
     #[serde(default)]
@@ -234,6 +235,18 @@ mod tests {
         assert_eq!(cfg.role, ["FULLSTACK", "DEVELOPER"]);
         assert_eq!(cfg.commit_window_days, 365);
         assert_eq!(cfg.kicker, "PROFILE // 001");
+    }
+
+    #[test]
+    fn omitted_status_defaults_to_empty() {
+        let cfg: Config = serde_json::from_str(
+            r#"{
+              "handle":"x","brand":"X","name":"X","role":["A","B"],"tagline":"t",
+              "about":"a","contacts":[]
+            }"#,
+        )
+        .unwrap();
+        assert_eq!(cfg.status, "");
     }
 
     #[test]

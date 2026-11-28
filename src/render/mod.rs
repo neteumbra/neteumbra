@@ -301,7 +301,7 @@ mod tests {
             .find(|f| f.path == "assets/stage/hero.svg")
             .unwrap();
         assert!(hero.content.contains(">NETEUMBRA</text>"));
-        assert!(hero.content.contains("AVAILABLE FOR NEW PROJECTS"));
+        assert!(!hero.content.contains("AVAILABLE FOR NEW PROJECTS"));
         let ticker = out
             .files
             .iter()

@@ -49,7 +49,8 @@ pub fn render(cfg: &Config, _cache: &Cache) -> String {
         esc(&cfg.tagline)
     ));
 
-    // Status + portfolio.
+    // Status + portfolio. No configured status means no status line at all —
+    // not even the pulsing dot that would be left dangling with empty text.
     let portfolio = portfolio_label(cfg);
     let portfolio_text = if portfolio.is_empty() {
         String::new()
@@ -59,25 +60,33 @@ pub fn render(cfg: &Config, _cache: &Cache) -> String {
             esc(&portfolio)
         )
     };
-    body.push_str(&format!(
-        r#"<circle class="pulse" cx="52" cy="258" r="4" fill="{ACCENT}"/><text x="66" y="262" font-size="10.5" fill="{ACCENT}" letter-spacing="1.8">{}</text>{}"#,
-        esc(&status),
-        portfolio_text
-    ));
+    let status_text = if status.is_empty() {
+        String::new()
+    } else {
+        format!(
+            r#"<circle class="pulse" cx="52" cy="258" r="4" fill="{ACCENT}"/><text x="66" y="262" font-size="10.5" fill="{ACCENT}" letter-spacing="1.8">{}</text>"#,
+            esc(&status)
+        )
+    };
+    body.push_str(&status_text);
+    body.push_str(&portfolio_text);
 
     let alt = alt(cfg);
     doc(W, H, &alt, &body, "", &defs(), Some(16.0))
 }
 
 pub fn alt(cfg: &Config) -> String {
-    format!(
-        "{} — {} {}. {}. {}.",
+    let mut out = format!(
+        "{} — {} {}. {}.",
         cfg.name,
         title_case(cfg.role.first().map(String::as_str).unwrap_or("")),
         title_case(cfg.role.get(1).map(String::as_str).unwrap_or("")),
-        cfg.tagline,
-        sentence_case(&cfg.status)
-    )
+        cfg.tagline
+    );
+    if !cfg.status.trim().is_empty() {
+        out.push_str(&format!(" {}.", sentence_case(&cfg.status)));
+    }
+    out
 }
 
 /// The hero's bottom rail points at the portfolio URL from the config, not at
@@ -149,7 +158,23 @@ mod tests {
         assert!(svg.contains("FULLSTACK DEVELOPER"));
         assert!(svg.contains("NETEUMBRA.GITHUB.IO"));
         assert!(!svg.contains("GITHUB.COM/"));
-        assert!(svg.contains("AVAILABLE FOR NEW PROJECTS"));
+        assert!(!svg.contains("AVAILABLE FOR NEW PROJECTS"));
+        assert!(!svg.contains("class=\"pulse\""));
         assert!(svg.contains("prefers-reduced-motion"));
+    }
+
+    #[test]
+    fn hero_keeps_an_explicit_status() {
+        let cfg: Config = serde_json::from_str(
+            r#"{
+              "handle":"x","brand":"X","name":"X","role":["A","B"],"tagline":"t",
+              "status":"OPEN","about":"a","contacts":[]
+            }"#,
+        )
+        .unwrap();
+        let svg = render(&cfg, &Cache::default());
+        assert!(svg.contains(">OPEN</text>"));
+        assert!(svg.contains("class=\"pulse\""));
+        assert_eq!(alt(&cfg), "X — A B. t. Open.");
     }
 }
