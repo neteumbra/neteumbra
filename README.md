@@ -10,7 +10,7 @@
 
 <p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="FULLSTACK DEVELOPER   ·   SECURITY BY DEFAULT   ·   JAVA   ·   SPRING BOOT   ·   TYPESCRIPT   ·   ASTRO   ·   LINUX   ·   DOCKER   ·   SECOPS   ·   385 COMMITS · 12M   ·   20 STARS   ·   13 PUBLIC REPOS   ·   14 FOLLOWERS   ·   SYNC 2026-11-28   ·   THANKS FOR STOPPING BY   ★   " /></p>
 
-<p align="center"><img src="assets/stage/about.svg" width="100%" alt="01 / About neteumbra — fullstack developer. Web, APIs, Linux and security; also a Spanish-language hacking and Linux channel." /></p>
+<p align="center"><img src="assets/stage/about.svg" width="100%" alt="01 / About neteumbra — fullstack developer. Web, APIs, Linux and security; also a hacking and Linux channel." /></p>
 
 <p align="center">
 <img src="assets/stage/h-targets.svg" width="100%" alt="Select target: featured projects" /><br>

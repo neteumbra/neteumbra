@@ -18,7 +18,7 @@ const BODY_MAX_LINES: usize = 4;
 /// as page text. It still lives inside the rendered SVG, which is an image.
 pub fn alt(cfg: &Config) -> String {
     format!(
-        "01 / About {} — {}. Web, APIs, Linux and security; also a Spanish-language hacking and Linux channel.",
+        "01 / About {} — {}. Web, APIs, Linux and security; also a hacking and Linux channel.",
         cfg.name,
         cfg.role.join(" ").to_lowercase()
     )
@@ -220,5 +220,16 @@ mod tests {
         let svg = render(&config(&format!("\"{text}\"")));
         assert!(height(&svg) < 400.0, "height {}", height(&svg));
         assert!(svg.contains('…'));
+    }
+
+    #[test]
+    fn channel_is_not_qualified_by_language_or_size() {
+        let cfg: Config = serde_json::from_str(include_str!("../../profile.config.json")).unwrap();
+        let svg = render(&cfg);
+        for banned in ["Spanish-language", "subscribers", "17.5K"] {
+            assert!(!svg.contains(banned), "{banned} is back in the about SVG");
+            assert!(!alt(&cfg).contains(banned), "{banned} is back in the alt");
+        }
+        assert!(alt(&cfg).contains("a hacking and Linux channel"));
     }
 }
