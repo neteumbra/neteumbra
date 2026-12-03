@@ -149,7 +149,7 @@ fn readme_is_images_only_and_alt_text_is_clean() {
         .filter_map(|chunk| chunk.split('"').next())
     {
         assert!(
-            !alt.contains("neteumbra"),
+            !alt.contains("NeTenebrae"),
             "alt text leaks the channel name: {alt}"
         );
     }

@@ -8,15 +8,25 @@ use super::Image;
 pub fn render(images: &[&Image]) -> String {
     let mut cards = String::new();
     for image in images {
+        let img = format!(
+            r#"<img src="{src}" alt="{alt}" />"#,
+            src = esc(&image.file),
+            alt = esc(&image.alt)
+        );
+        let content = match image.href.as_deref().filter(|h| !h.trim().is_empty()) {
+            Some(href) => format!(
+                r#"<a href="{href}" target="_blank" rel="noopener noreferrer">{img}</a>"#,
+                href = esc(href)
+            ),
+            None => img,
+        };
         cards.push_str(&format!(
             r#"<section>
   <h2>{file}</h2>
-  <div class="stage"><img src="{src}" alt="{alt}" /></div>
+  <div class="stage">{content}</div>
 </section>
 "#,
             file = esc(&image.file),
-            src = esc(&image.file),
-            alt = esc(&image.alt)
         ));
     }
 
@@ -79,6 +89,7 @@ pub fn render(images: &[&Image]) -> String {
     display: flex; justify-content: center;
     padding: 10px; border: 1px dashed var(--line); border-radius: 10px;
   }}
+  .stage a {{ display: inline-flex; max-width: 100%; }}
   .stage img {{ max-width: 100%; height: auto; }}
   .note {{ color: var(--muted); margin: 0 0 24px; }}
 </style>

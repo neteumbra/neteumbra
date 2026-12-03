@@ -39,6 +39,7 @@
 			"url": "https://neteumbra.github.io",
 			"filled": true
 		},
-		{ "label": "YOUTUBE", "url": "https://www.youtube.com/@neteumbra" }
+		{ "label": "YOUTUBE", "url": "https://www.youtube.com/@neteumbra" },
+		{ "label": "GITHUB", "url": "https://github.com/neteumbra" }
 	]
 }
