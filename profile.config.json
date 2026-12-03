@@ -6,7 +6,7 @@
 	"role": ["FULLSTACK", "DEVELOPER"],
 	"tagline": "Java & Astro · Linux & SecOps",
 	"kicker": "NETEUMBRA // PROFILE",
-	"about": "I build websites, APIs and tools with one rule: security is designed in from day one. Astro and TypeScript on the frontend, Spring Boot and PostgreSQL on the backend, Linux underneath. I also run neteumbra, a channel about hacking and Linux.",
+	"about": "I build websites, APIs and tools with one rule: security is designed in from day one. Astro and TypeScript on the frontend, Spring Boot and PostgreSQL on the backend, Linux underneath. I also run NeTenebrae, a channel about hacking and Linux.",
 	"stack": [
 		"JAVA",
 		"SPRING BOOT",
