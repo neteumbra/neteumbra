@@ -30,7 +30,7 @@ pub fn render(cfg: &Config, cache: &Cache) -> (String, String) {
     if let Some(stamp) = cache.generated_at.as_deref().and_then(|s| s.get(0..10)) {
         parts.push(format!("SYNC {stamp}"));
     }
-    parts.push("THANKS FOR STOPPING BY".into());
+    parts.push("END OF STREAM".into());
 
     let unit = format!("{}   ★   ", parts.join("   ·   "));
     let size = 11.0;
@@ -73,7 +73,7 @@ mod tests {
         let (svg, alt) = render(&config(), &Cache::default());
         assert!(!svg.contains("COMMITS"));
         assert!(svg.contains("SECURITY BY DEFAULT"));
-        assert!(svg.contains("THANKS FOR STOPPING BY"));
+        assert!(svg.contains("END OF STREAM"));
         assert!(alt.contains("★"));
     }
 

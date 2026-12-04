@@ -120,7 +120,7 @@ fn readme_is_images_only_and_alt_text_is_clean() {
     let output = build(&config(), &cache());
     let readme = output.files.iter().find(|f| f.path == "README.md").unwrap();
 
-    let hero_alt = "alt=\"neteumbra — Fullstack Developer.";
+    let hero_alt = "alt=\"neteumbra — Fullstack Security Dev.";
     assert!(readme.content.contains(hero_alt));
     assert!(!readme.content.contains("CONTACT ↗"), "contact button is back");
     assert!(

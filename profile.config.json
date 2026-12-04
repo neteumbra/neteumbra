@@ -3,10 +3,10 @@
 	"handle": "neteumbra",
 	"brand": "NETEUMBRA",
 	"name": "neteumbra",
-	"role": ["FULLSTACK", "DEVELOPER"],
-	"tagline": "Java & Astro · Linux & SecOps",
-	"kicker": "NETEUMBRA // PROFILE",
-	"about": "I build secure web systems, from interface to infrastructure. Astro and TypeScript on the frontend, Spring Boot and PostgreSQL on the backend, Linux underneath. Off the clock, I run NeTenebrae—a hacking and Linux channel—and hunt bugs for fun.",
+	"role": ["FULLSTACK", "SECURITY DEV"],
+	"tagline": "Web applications built with security in mind, from frontend to Linux.",
+	"kicker": "SYSTEMS · SECURITY · LINUX",
+	"about": "I build secure web systems, from interface to infrastructure. Java, Spring Boot, and PostgreSQL on the backend; Astro and TypeScript on the frontend, running on Linux and Docker. Off the clock, I run NeTenebrae, a hacking and Linux channel, and hunt bugs for fun.",
 	"stack": [
 		"JAVA",
 		"SPRING BOOT",
@@ -22,14 +22,15 @@
 	"projects": [
 		{
 			"repo": "NeTenebrae-Sec/neCyberWiki",
-			"description": "Personal cybersecurity knowledge base: pentesting notes, CTF write-ups and cheatsheets, published as a browsable static site.",
+			"description": "Structured cybersecurity knowledge base: pentesting notes, CTF write-ups, and cheatsheets published as a static site.",
 			"tag": "DOCS · ASTRO",
 			"live": "https://netenebrae-sec.github.io/neCyberWiki/"
 		},
 		{
 			"repo": "NeTenebrae-Sec/neBSPWM",
-			"description": "My bspwm desktop environment: a tuned Linux workstation with a custom QML status bar and helper scripts.",
-			"tag": "QML · LINUX"
+			"description": "Custom bspwm desktop environment on Linux with a QML status bar, keyboard-driven workflow, and automation scripts.",
+			"tag": "QML · LINUX",
+			"wip": true
 		}
 	],
 

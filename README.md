@@ -6,16 +6,16 @@
   Last data sync: 2026-11-30T14:53:04Z
 -->
 
-<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="neteumbra — Fullstack Developer. Java &amp; Astro · Linux &amp; SecOps." /></p>
+<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="neteumbra — Fullstack Security Dev. Web applications built with security in mind, from frontend to Linux." /></p>
 
-<p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="FULLSTACK DEVELOPER   ·   SECURITY BY DEFAULT   ·   JAVA   ·   SPRING BOOT   ·   TYPESCRIPT   ·   ASTRO   ·   LINUX   ·   DOCKER   ·   SECOPS   ·   385 COMMITS · 12M   ·   20 STARS   ·   13 PUBLIC REPOS   ·   14 FOLLOWERS   ·   SYNC 2026-11-30   ·   THANKS FOR STOPPING BY   ★   " /></p>
+<p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="FULLSTACK SECURITY DEV   ·   SECURITY BY DEFAULT   ·   JAVA   ·   SPRING BOOT   ·   TYPESCRIPT   ·   ASTRO   ·   LINUX   ·   DOCKER   ·   SECOPS   ·   385 COMMITS · 12M   ·   20 STARS   ·   13 PUBLIC REPOS   ·   14 FOLLOWERS   ·   SYNC 2026-11-30   ·   END OF STREAM   ★   " /></p>
 
-<p align="center"><img src="assets/stage/about.svg" width="100%" alt="01 / About neteumbra — fullstack developer. Web, APIs, Linux and security; also a hacking and Linux channel." /></p>
+<p align="center"><img src="assets/stage/about.svg" width="100%" alt="01 / About neteumbra — fullstack security dev. Web, APIs, Linux and security; also a hacking and Linux channel." /></p>
 
 <p align="center">
 <img src="assets/stage/h-targets.svg" width="100%" alt="Select target: featured projects" /><br>
-<a href="https://github.com/NeTenebrae-Sec/neCyberWiki"><img src="assets/stage/target-0.svg" width="100%" alt="01 — neCyberWiki: Personal cybersecurity knowledge base: pentesting notes, CTF write-ups and cheatsheets, published as a browsable static site. (9 stars)" /></a><br>
-<a href="https://github.com/NeTenebrae-Sec/neBSPWM"><img src="assets/stage/target-1.svg" width="100%" alt="02 — neBSPWM: My bspwm desktop environment: a tuned Linux workstation with a custom QML status bar and helper scripts. (10 stars) — in development" /></a><br>
+<a href="https://github.com/NeTenebrae-Sec/neCyberWiki"><img src="assets/stage/target-0.svg" width="100%" alt="01 — neCyberWiki: Structured cybersecurity knowledge base: pentesting notes, CTF write-ups, and cheatsheets published as a static site. (9 stars)" /></a><br>
+<a href="https://github.com/NeTenebrae-Sec/neBSPWM"><img src="assets/stage/target-1.svg" width="100%" alt="02 — neBSPWM: Custom bspwm desktop environment on Linux with a QML status bar, keyboard-driven workflow, and automation scripts. (10 stars) — in development" /></a><br>
 </p>
 
 <p align="center">

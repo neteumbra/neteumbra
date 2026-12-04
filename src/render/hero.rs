@@ -76,12 +76,13 @@ pub fn render(cfg: &Config, _cache: &Cache) -> String {
 }
 
 pub fn alt(cfg: &Config) -> String {
+    let tagline = cfg.tagline.trim().trim_end_matches('.').trim();
     let mut out = format!(
         "{} — {} {}. {}.",
         cfg.name,
         title_case(cfg.role.first().map(String::as_str).unwrap_or("")),
         title_case(cfg.role.get(1).map(String::as_str).unwrap_or("")),
-        cfg.tagline
+        tagline
     );
     if !cfg.status.trim().is_empty() {
         out.push_str(&format!(" {}.", sentence_case(&cfg.status)));
@@ -112,12 +113,17 @@ fn defs() -> String {
 }
 
 fn title_case(s: &str) -> String {
-    let lower = s.to_lowercase();
-    let mut chars = lower.chars();
-    match chars.next() {
-        Some(first) => first.to_uppercase().collect::<String>() + chars.as_str(),
-        None => String::new(),
-    }
+    s.split_whitespace()
+        .map(|word| {
+            let lower = word.to_lowercase();
+            let mut chars = lower.chars();
+            match chars.next() {
+                Some(first) => first.to_uppercase().collect::<String>() + chars.as_str(),
+                None => String::new(),
+            }
+        })
+        .collect::<Vec<_>>()
+        .join(" ")
 }
 
 fn sentence_case(s: &str) -> String {
@@ -155,7 +161,7 @@ mod tests {
         ] {
             assert!(!svg.contains(needle), "{needle} should not be in the hero");
         }
-        assert!(svg.contains("FULLSTACK DEVELOPER"));
+        assert!(svg.contains("FULLSTACK SECURITY DEV"));
         assert!(svg.contains("NETEUMBRA.GITHUB.IO"));
         assert!(!svg.contains("GITHUB.COM/"));
         assert!(!svg.contains("AVAILABLE FOR NEW PROJECTS"));
