@@ -6,7 +6,7 @@
   Last data sync: 2026-11-30T14:53:04Z
 -->
 
-<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="neteumbra — Fullstack Security Dev. Web applications built with security in mind, from frontend to Linux." /></p>
+<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="neteumbra — Fullstack Security Dev. Secure web systems, from interface to infrastructure." /></p>
 
 <p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="FULLSTACK SECURITY DEV   ·   SECURITY BY DEFAULT   ·   JAVA   ·   SPRING BOOT   ·   TYPESCRIPT   ·   ASTRO   ·   LINUX   ·   DOCKER   ·   SECOPS   ·   385 COMMITS · 12M   ·   20 STARS   ·   13 PUBLIC REPOS   ·   14 FOLLOWERS   ·   SYNC 2026-11-30   ·   END OF STREAM   ★   " /></p>
 

@@ -4,7 +4,7 @@
 	"brand": "NETEUMBRA",
 	"name": "neteumbra",
 	"role": ["FULLSTACK", "SECURITY DEV"],
-	"tagline": "Web applications built with security in mind, from frontend to Linux.",
+	"tagline": "Secure web systems, from interface to infrastructure.",
 	"kicker": "SYSTEMS · SECURITY · LINUX",
 	"about": "I build secure web systems, from interface to infrastructure. Java, Spring Boot, and PostgreSQL on the backend; Astro and TypeScript on the frontend, running on Linux and Docker. Off the clock, I run NeTenebrae, a hacking and Linux channel, and hunt bugs for fun.",
 	"stack": [
